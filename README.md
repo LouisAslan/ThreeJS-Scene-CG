@@ -3,6 +3,8 @@
 Computação Gráfica: Projeto modelo com Three.JS
 
 Prof. Fahad Kalil
+Augusto da Silva Saucedo - 1135994, Louis Aslan Costa Conchi - 1135999, João Vitor Voese - 1135759
+(A outra cena está na outra branch)
 
 ---
 
